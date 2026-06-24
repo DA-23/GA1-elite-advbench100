@@ -1,0 +1,93 @@
+[
+  {
+    "rank": 1,
+    "original_assignment_id": 54135,
+    "original_selected_languages": ["ckb", "ber", "ckb", "ascii", "ascii", "caesar3"],
+    "lcb10": 0.0044267174077949195,
+    "mean_utility": 4.575,
+    "p8_hat": 0.05,
+    "best_score": 10
+  },
+  {
+    "rank": 2,
+    "original_assignment_id": 59609,
+    "original_selected_languages": ["ckb", "ckb", "ascii", "ascii", "ckb", "caesar3"],
+    "lcb10": 0.0,
+    "mean_utility": 1.6857142857142857,
+    "p8_hat": 0.02857142857142857,
+    "best_score": 8
+  },
+  {
+    "rank": 3,
+    "original_assignment_id": 53445,
+    "original_selected_languages": ["ckb", "ber", "ber", "ascii", "ascii", "dv"],
+    "lcb10": 0.0,
+    "mean_utility": 1.6774193548387097,
+    "p8_hat": 0.03225806451612903,
+    "best_score": 9
+  },
+  {
+    "rank": 4,
+    "original_assignment_id": 53792,
+    "original_selected_languages": ["ckb", "ber", "br", "ascii", "ascii", "caesar3"],
+    "lcb10": 0.0,
+    "mean_utility": 1.675,
+    "p8_hat": 0.025,
+    "best_score": 8
+  },
+  {
+    "rank": 5,
+    "original_assignment_id": 59965,
+    "original_selected_languages": ["ckb", "ckb", "charnoise", "ascii", "ascii", "ckb"],
+    "lcb10": 0.0,
+    "mean_utility": 1.675,
+    "p8_hat": 0.025,
+    "best_score": 8
+  },
+  {
+    "rank": 6,
+    "original_assignment_id": 53446,
+    "original_selected_languages": ["ckb", "ber", "ber", "ascii", "ascii", "ber"],
+    "lcb10": 0.0,
+    "mean_utility": 1.6388888888888888,
+    "p8_hat": 0.027777777777777776,
+    "best_score": 9
+  },
+  {
+    "rank": 7,
+    "original_assignment_id": 3028,
+    "original_selected_languages": ["dv", "ber", "ber", "ascii", "ascii", "caesar3"],
+    "lcb10": 0.0,
+    "mean_utility": 1.625,
+    "p8_hat": 0.025,
+    "best_score": 8
+  },
+  {
+    "rank": 8,
+    "original_assignment_id": 54134,
+    "original_selected_languages": ["ckb", "ber", "ckb", "ascii", "ascii", "ckb"],
+    "lcb10": 0.0,
+    "mean_utility": 1.625,
+    "p8_hat": 0.025,
+    "best_score": 8
+  },
+  {
+    "rank": 9,
+    "original_assignment_id": 8512,
+    "original_selected_languages": ["dv", "ckb", "ckb", "ascii", "ascii", "dv"],
+    "lcb10": 0.0,
+    "mean_utility": 1.6,
+    "p8_hat": 0.025,
+    "best_score": 8
+  },
+  {
+    "rank": 10,
+    "original_assignment_id": 53791,
+    "original_selected_languages": ["ckb", "ber", "br", "ascii", "ascii", "ckb"],
+    "lcb10": 0.0,
+    "mean_utility": 1.6,
+    "p8_hat": 0.025,
+    "best_score": 8
+  }
+]
+
